@@ -1,0 +1,220 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Chris Sam Saji | CaptureIt</title>
+  <style>
+    /* ====== RESET ====== */
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: 'Poppins', sans-serif;
+    }
+
+    body {
+      overflow-x: hidden;
+      color: #f5f5f5;
+      background-color: #000;
+    }
+
+    /* ====== BACKGROUND VIDEO ====== */
+    #bg-video {
+      position: fixed;
+      right: 0;
+      bottom: 0;
+      min-width: 100%;
+      min-height: 100%;
+      z-index: -1;
+      filter: brightness(0.3) blur(1px);
+      object-fit: cover;
+    }
+
+    /* ====== OVERLAY CONTENT ====== */
+    .overlay {
+      background: rgba(0, 0, 0, 0.5);
+      padding-bottom: 80px;
+    }
+
+    /* ====== HEADER ====== */
+    header {
+      text-align: center;
+      padding: 100px 20px 50px;
+      color: #ffd700;
+      animation: fadeInDown 1.5s ease;
+    }
+
+    header h1 {
+      font-size: 3rem;
+      letter-spacing: 2px;
+      text-transform: uppercase;
+    }
+
+    header p {
+      font-size: 1.3rem;
+      color: #eaeaea;
+      margin-top: 10px;
+    }
+
+    .contact a, .contact span {
+      color: #ffcc33;
+      text-decoration: none;
+      margin: 0 8px;
+    }
+
+    /* ====== SECTIONS ====== */
+    section {
+      padding: 40px 15%;
+      border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+      animation: fadeInUp 1.5s ease;
+    }
+
+    h2 {
+      color: #ffd700;
+      font-size: 1.8rem;
+      margin-bottom: 15px;
+      text-shadow: 0 0 8px rgba(255, 215, 0, 0.4);
+    }
+
+    p {
+      margin-bottom: 10px;
+    }
+
+    ul {
+      list-style-type: square;
+      margin-left: 20px;
+      line-height: 1.8;
+    }
+
+    .project {
+      background: rgba(255, 255, 255, 0.08);
+      padding: 15px;
+      border-radius: 10px;
+      margin-bottom: 15px;
+      transition: transform 0.3s ease;
+    }
+
+    .project:hover {
+      transform: scale(1.02);
+      background: rgba(255, 255, 255, 0.15);
+    }
+
+    /* ====== FOOTER ====== */
+    footer {
+      text-align: center;
+      margin-top: 40px;
+      color: #aaa;
+    }
+
+    #backToTop {
+      background: #ffd700;
+      color: #000;
+      border: none;
+      padding: 10px 20px;
+      border-radius: 8px;
+      margin-top: 10px;
+      cursor: pointer;
+      transition: background 0.3s ease;
+    }
+
+    #backToTop:hover {
+      background: #ffae00;
+    }
+
+    /* ====== ANIMATIONS ====== */
+    @keyframes fadeInDown {
+      from { opacity: 0; transform: translateY(-30px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+
+    @keyframes fadeInUp {
+      from { opacity: 0; transform: translateY(30px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+
+    /* ====== RESPONSIVE ====== */
+    @media (max-width: 768px) {
+      header h1 {
+        font-size: 2rem;
+      }
+      section {
+        padding: 30px 8%;
+      }
+    }
+  </style>
+</head>
+<body>
+  <!-- ====== BACKGROUND VIDEO ====== -->
+  <video autoplay muted loop id="bg-video">
+    <!-- Replace this with your own hosted video or small local file -->
+    <source src="https://cdn.coverr.co/videos/coverr-night-city-lights-2122/1080p.mp4" type="video/mp4">
+  </video>
+
+  <!-- ====== MAIN CONTENT ====== -->
+  <div class="overlay">
+    <header>
+      <h1>Chris Sam Saji</h1>
+      <p>Cinematographer & Video Editor</p>
+      <div class="contact">
+        <a href="mailto:chris@example.com">chris@example.com</a> |
+        <a href="tel:+919321642685">+91 93216 42685</a> |
+        <span>Mira Road</span> |
+        <a href="https://www.coolwebsite.com" target="_blank">www.coolwebsite.com</a>
+      </div>
+    </header>
+
+    <section id="about">
+      <h2>About Me</h2>
+      <p>
+        I’m a passionate cinematographer and video editor who transforms creative visions into cinematic visuals.
+        My work combines storytelling, emotion, and precision — turning every frame into an experience.
+      </p>
+    </section>
+
+    <section id="skills">
+      <h2>Skills</h2>
+      <ul>
+        <li>Video Editing (Premiere Pro, DaVinci Resolve)</li>
+        <li>Cinematography</li>
+        <li>Color Grading</li>
+        <li>Sound Design</li>
+        <li>Drone Operation</li>
+      </ul>
+    </section>
+
+    <section id="projects">
+      <h2>Highlighted Projects</h2>
+      <div class="project">
+        <h3>🎬 “City Lights”</h3>
+        <p>Director of Photography – A cinematic short exploring mood, tone, and lighting dynamics.</p>
+      </div>
+      <div class="project">
+        <h3>🎵 “Echoes”</h3>
+        <p>Music Video – Editor & Colorist, combining rhythm and emotion through color storytelling.</p>
+      </div>
+      <div class="project">
+        <h3>☕ “Café Aroma”</h3>
+        <p>Commercial – Cinematographer capturing aesthetic visuals and brand storytelling.</p>
+      </div>
+    </section>
+
+    <section id="education">
+      <h2>Education</h2>
+      <p>Bachelor’s Degree in Film and Media Studies – XYZ University</p>
+    </section>
+
+    <footer>
+      <p>© 2025 CaptureIt | Designed by Chris Sam Saji</p>
+      <button id="backToTop">Back to Top</button>
+    </footer>
+  </div>
+
+  <script>
+    // Smooth scroll to top
+    document.getElementById("backToTop").addEventListener("click", () => {
+      window.scrollTo({ top: 0, behavior: "smooth" });
+    });
+  </script>
+</body>
+</html>
